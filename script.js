@@ -27,4 +27,46 @@
             }
         });
     }
+
+    // Copy email to clipboard
+    var copyBtn = document.getElementById('copyEmail');
+    var copyText = document.getElementById('copyEmailText');
+    var copyHint = document.getElementById('copyHint');
+    var EMAIL = 'betulaykaba.work@gmail.com';
+    var revertTimer = null;
+
+    function showCopied() {
+        copyText.textContent = 'Copied!';
+        copyBtn.classList.add('copied');
+        if (copyHint) copyHint.textContent = 'Email address copied to clipboard';
+        clearTimeout(revertTimer);
+        revertTimer = setTimeout(function () {
+            copyText.textContent = EMAIL;
+            copyBtn.classList.remove('copied');
+            if (copyHint) copyHint.textContent = 'Click to copy';
+        }, 1800);
+    }
+
+    function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = EMAIL;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (err) { /* ignore */ }
+        document.body.removeChild(ta);
+        showCopied();
+    }
+
+    if (copyBtn && copyText) {
+        copyBtn.addEventListener('click', function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(EMAIL).then(showCopied, fallbackCopy);
+            } else {
+                fallbackCopy();
+            }
+        });
+    }
 })();

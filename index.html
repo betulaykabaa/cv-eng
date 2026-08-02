@@ -31,7 +31,7 @@
                 <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false">
                 <span></span><span></span>
             </button>
         </div>
@@ -313,10 +313,14 @@
                     For Andraste Labs, multi-agent systems, or collaboration: the fastest way to reach me is email.
                 </p>
                 <div class="hero-actions">
-                    <a class="btn btn-solid" href="mailto:betulaykaba.work@gmail.com">Email me</a>
+                    <button class="btn btn-solid copy-email" id="copyEmail" type="button" aria-label="Copy email address">
+                        <span id="copyEmailText">betulaykaba.work@gmail.com</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                    </button>
                     <a class="btn btn-ghost" href="https://linkedin.com/in/betulay-kaba" target="_blank" rel="noopener">LinkedIn</a>
                     <a class="btn btn-ghost" href="https://github.com/betulaykabaa" target="_blank" rel="noopener">GitHub</a>
                 </div>
+                <p class="copy-hint" id="copyHint">Click to copy</p>
             </div>
         </section>
 
