@@ -3,721 +3,331 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Betulay Kaba - AI Project Specialist, Biomedical Engineer, Multi-Agent & Automation Systems Developer">
-    <meta name="keywords" content="Betulay Kaba, AI Specialist, Biomedical Engineer, Multi-Agent Systems, n8n Automation, LangChain, Claude API, Generative AI, Python, FastAPI">
+    <meta name="description" content="Betulay Kaba, Founder of Andraste Labs. Multi-agent systems and AI code validation.">
+    <meta name="keywords" content="Betulay Kaba, Andraste Labs, Aegis, Team-AI, Multi-Agent Systems, AI Code Validation, Claude API, Python, FastAPI">
     <meta name="author" content="Betulay Kaba">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Betulay Kaba - AI Project Specialist Portfolio">
-    <meta property="og:description" content="AI Project Specialist & Biomedical Engineer | Multi-Agent & Automation Systems Developer">
+    <meta property="og:title" content="Betulay Kaba | Founder, Andraste Labs">
+    <meta property="og:description" content="Multi-agent systems and AI code validation. Builder of Team-AI and Aegis.">
     <meta property="og:type" content="website">
 
     <title>Betulay Kaba | Founder, Andraste Labs</title>
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,480;9..144,560&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="loader-content">
-            <div class="loader-spinner"></div>
-            <h3 class="loader-text">Betulay Kaba</h3>
-        </div>
-    </div>
 
-    <!-- Progress Bar -->
-    <div class="progress-container">
-        <div class="progress-bar" id="progressBar"></div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-brand">
-                <span class="brand-text">Betulay Kaba</span>
-                <span class="brand-subtitle">Portfolio</span>
-            </div>
-
-            <ul class="nav-menu" id="navMenu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">
-                        <i class="fas fa-home"></i>
-                        <span>Home</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">
-                        <i class="fas fa-user"></i>
-                        <span>About</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#experience" class="nav-link">
-                        <i class="fas fa-briefcase"></i>
-                        <span>Experience</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">
-                        <i class="fas fa-project-diagram"></i>
-                        <span>Projects</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">
-                        <i class="fas fa-code"></i>
-                        <span>Skills</span>
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">
-                        <i class="fas fa-envelope"></i>
-                        <span>Contact</span>
-                    </a>
-                </li>
-            </ul>
-
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-background">
-            <div class="animated-shape shape-1"></div>
-            <div class="animated-shape shape-2"></div>
-            <div class="animated-shape shape-3"></div>
-        </div>
-
-        <div class="hero-content">
-            <div class="hero-text" data-aos="fade-up">
-                <h3 class="hero-subtitle">Hello, I'm</h3>
-                <h1 class="hero-title">
-                    Betulay <span class="gradient-text">Kaba</span>
-                </h1>
-                <h2 class="hero-role">
-                    <span id="typed-text"></span>
-                    <span class="cursor">|</span>
-                </h2>
-                <p class="hero-description">
-                    Founder at Andraste Labs | Multi-Agent Systems & AI Code Validation
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <i class="fas fa-folder-open"></i>
-                        View My Projects
-                    </a>
-                    <a href="#contact" class="btn btn-outline">
-                        <i class="fas fa-comments"></i>
-                        Get In Touch
-                    </a>
-                </div>
-
-                <div class="hero-social">
-                    <a href="https://linkedin.com/in/betulay-kaba" target="_blank" class="social-icon">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/betulaykabaa" target="_blank" class="social-icon">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="mailto:betulaykaba.work@gmail.com" class="social-icon">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-image" data-aos="fade-left">
-                <div class="image-container">
-                    <div class="image-decoration"></div>
-                    <i class="fas fa-user-tie hero-avatar"></i>
-                </div>
-            </div>
-        </div>
-
-        <div class="scroll-indicator">
-            <i class="fas fa-mouse"></i>
-            <span>Scroll Down</span>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-user-circle"></i>
-                About Me
-            </h2>
-
-            <div class="about-content">
-                <div class="about-stats" data-aos="fade-right">
-                    <div class="stat-card">
-                        <i class="fas fa-calendar-alt"></i>
-                        <h3 class="stat-number" data-count="5">0</h3>
-                        <p>Years Experience</p>
-                    </div>
-                    <div class="stat-card">
-                        <i class="fas fa-certificate"></i>
-                        <h3 class="stat-number" data-count="5">0</h3>
-                        <p>Certifications</p>
-                    </div>
-                    <div class="stat-card">
-                        <i class="fas fa-rocket"></i>
-                        <h3 class="stat-number" data-count="5">0</h3>
-                        <p>Key Projects</p>
-                    </div>
-                    <div class="stat-card">
-                        <i class="fas fa-users"></i>
-                        <h3 class="stat-number" data-count="8">0</h3>
-                        <p>AI Agents Built</p>
-                    </div>
-                </div>
-
-                <div class="about-text" data-aos="fade-left">
-                    <h3>Founder at Andraste Labs | Biomedical Engineer turned AI builder</h3>
-                    <p>
-                        AI specialist and biomedical engineer with a career built at the intersection of technology, quality, and healthcare. My interest in AI began during university, where I worked on ML-based sleep stage classification and autonomous UAV systems.
-                    </p>
-                    <p>
-                        During 4 years as a Quality Manager in the medical device industry, I identified critical workflow inefficiencies and began building AI-driven solutions. In October 2025 I founded Andraste Labs, where I build Team-AI, a multi-agent code generation platform, and Aegis, an open source validator for AI-generated code. Since July 2026 this is my full-time work.
-                    </p>
-
-                    <div class="about-info">
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Istanbul, Turkey</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>betulaykaba.work@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <span>B.Sc. Biomedical Engineering</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-briefcase"></i>
-                My Experience
-            </h2>
-
-            <div class="timeline">
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">Oct 2025 - Present</div>
-                        <h3>Founder</h3>
-                        <h4>Andraste Labs</h4>
-                        <ul>
-                            <li><i class="fas fa-check"></i> Building Team-AI: 8 specialist AI agents that plan, build, and validate full-stack applications end to end</li>
-                            <li><i class="fas fa-check"></i> Built a continuous validation engine: cross-file interface graph, data-contract pinning, deterministic autofixes</li>
-                            <li><i class="fas fa-check"></i> Open-sourcing the validation core as Aegis (Apache 2.0), launching Fall 2026</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">Jan 2026 - Jul 2026</div>
-                        <h3>AI Project Specialist</h3>
-                        <h4>Arikan Time</h4>
-                        <ul>
-                            <li><i class="fas fa-check"></i> Deployed generative AI pipeline (Gemini) producing 6 studio-angle images from single reference, eliminating $150K/year photography costs</li>
-                            <li><i class="fas fa-check"></i> Built n8n agents that auto-generate PDF product catalogs saving 3 person-months/year</li>
-                            <li><i class="fas fa-check"></i> Built ERP data enrichment bot via Google Chat + BigQuery pipeline</li>
-                            <li><i class="fas fa-check"></i> Developed AI meeting minutes bot using LangChain + Gemini</li>
-                            <li><i class="fas fa-check"></i> Deployed Gemini Vision pipeline extracting ~40 watch attributes automatically</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-right">
-                    <div class="timeline-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">Aug 2021 - Dec 2025</div>
-                        <h3>Product and Quality Manager</h3>
-                        <h4>Gokay Medikal</h4>
-                        <ul>
-                            <li><i class="fas fa-check"></i> ISO 9001 internal audits, MDR regulatory compliance</li>
-                            <li><i class="fas fa-check"></i> Medical device registration on DMO portal</li>
-                            <li><i class="fas fa-check"></i> Product training programs and tender management</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-left">
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">2016 - 2021</div>
-                        <h3>Bachelor of Biomedical Engineering</h3>
-                        <h4>Zonguldak Bulent Ecevit University</h4>
-                        <ul>
-                            <li><i class="fas fa-trophy"></i> ML-based sleep stage classification (graduation project)</li>
-                            <li><i class="fas fa-trophy"></i> Autonomous UAV systems development</li>
-                            <li><i class="fas fa-trophy"></i> TEKNOFEST 2020 contestant</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-project-diagram"></i>
-                Key Projects
-            </h2>
-
-            <div class="projects-grid">
-                <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-hospital"></i>
-                        </div>
-                        <span class="project-badge">2025</span>
-                    </div>
-                    <h3 class="project-title">MediConnect: AI Healthcare Platform</h3>
-                    <p class="project-description">
-                        Full-stack healthcare app: React + TypeScript + FastAPI. Patient dashboard, community with Care Circles, smartwatch sync. 40 automated tests, Docker deployment, role-based access.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag"><i class="fas fa-code"></i> React</span>
-                        <span class="tech-tag"><i class="fas fa-server"></i> FastAPI</span>
-                        <span class="tech-tag"><i class="fab fa-docker"></i> Docker</span>
-                    </div>
-                    <a href="https://github.com/betulaykabaa/MediConnect" target="_blank" class="project-btn">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-users-cog"></i>
-                        </div>
-                        <span class="project-badge">2025</span>
-                    </div>
-                    <h3 class="project-title">Team-AI: Multi-Agent Code Generation</h3>
-                    <p class="project-description">
-                        8 specialist AI agents powered by Claude API. DAG-based parallel workflow, quality gates, and a continuous validation engine. Now the core product of Andraste Labs; the validation core is open source as Aegis.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag"><i class="fas fa-brain"></i> Claude API</span>
-                        <span class="tech-tag"><i class="fas fa-project-diagram"></i> DAG</span>
-                        <span class="tech-tag"><i class="fas fa-database"></i> Redis</span>
-                    </div>
-                    <a href="https://github.com/andraste-labs/aegis" target="_blank" class="project-btn">
-                        Validation Core on GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-ambulance"></i>
-                        </div>
-                        <span class="project-badge">2025</span>
-                    </div>
-                    <h3 class="project-title">KAYRA: Emergency Triage System</h3>
-                    <p class="project-description">
-                        AI-powered patient triage scoring (ESI 1-5). Crisis detection, hospital routing, doctor panel. Flask + SQLAlchemy + WebSocket.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag"><i class="fas fa-brain"></i> AI</span>
-                        <span class="tech-tag"><i class="fab fa-python"></i> Flask</span>
-                        <span class="tech-tag"><i class="fas fa-plug"></i> WebSocket</span>
-                    </div>
-                    <a href="https://github.com/betulaykabaa/KAYRA" target="_blank" class="project-btn">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <div class="project-card" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-cogs"></i>
-                        </div>
-                        <span class="project-badge">2025</span>
-                    </div>
-                    <h3 class="project-title">n8n Agent Team: Workflow Automation</h3>
-                    <p class="project-description">
-                        Claude Code agent that builds n8n workflows via natural language. Multi-project support with credential isolation. Private repository, built for an employer environment.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag"><i class="fas fa-robot"></i> Claude</span>
-                        <span class="tech-tag"><i class="fas fa-stream"></i> n8n</span>
-                        <span class="tech-tag"><i class="fas fa-terminal"></i> CLI</span>
-                    </div>
-                </div>
-
-                <div class="project-card" data-aos="zoom-in" data-aos-delay="500">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <span class="project-badge">2025</span>
-                    </div>
-                    <h3 class="project-title">AI/ML Learning Path</h3>
-                    <p class="project-description">
-                        39 standalone Python scripts covering statistics, regression, classification, and boosting algorithms. A comprehensive hands-on AI/ML learning repository.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
-                        <span class="tech-tag"><i class="fas fa-brain"></i> ML</span>
-                        <span class="tech-tag"><i class="fas fa-chart-line"></i> Stats</span>
-                    </div>
-                    <a href="https://github.com/betulaykabaa/AI" target="_blank" class="project-btn">
-                        View on GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-code"></i>
-                Technical Skills
-            </h2>
-
-            <div class="skills-grid">
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                    <h3><i class="fas fa-robot"></i> AI & Automation</h3>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>Multi-Agent Systems (LangChain, Claude API)</span>
-                            <span class="skill-percent">92%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="92"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>Generative AI (Gemini Vision)</span>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="90"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>n8n Workflow Automation</span>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="88"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>LLM Integration & Prompt Engineering</span>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="90"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                    <h3><i class="fas fa-database"></i> Data & Integration</h3>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>BigQuery (SQL) & ETL Pipelines</span>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="88"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>RESTful API & WebSocket</span>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="90"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>Redis & PostgreSQL</span>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="85"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                    <h3><i class="fas fa-laptop-code"></i> Backend & Programming</h3>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>Python (asyncio) & FastAPI</span>
-                            <span class="skill-percent">92%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="92"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>JavaScript & TypeScript</span>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="85"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>Docker, Railway, CI/CD, GitHub Actions</span>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="85"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>C++, C#, MATLAB, R</span>
-                            <span class="skill-percent">80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="80"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
-                    <h3><i class="fas fa-clipboard-check"></i> Quality & Regulatory</h3>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>ISO 9001 & ISO 13485</span>
-                            <span class="skill-percent">95%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="95"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-header">
-                            <span>MDR Compliance & Internal Audit</span>
-                            <span class="skill-percent">92%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 0%" data-width="92"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-certificate"></i>
-                Certifications
-            </h2>
-
-            <div class="certificates-grid">
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="100">
-                    <i class="fas fa-award cert-icon"></i>
-                    <h4>Integrated QMS Quality Engineering</h4>
-                    <span class="cert-year">2024</span>
-                </div>
-
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="200">
-                    <i class="fas fa-language cert-icon"></i>
-                    <h4>English C1</h4>
-                    <span class="cert-year">2023</span>
-                </div>
-
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="300">
-                    <i class="fas fa-file-medical cert-icon"></i>
-                    <h4>MDR Regulation</h4>
-                    <span class="cert-year">2022</span>
-                </div>
-
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="400">
-                    <i class="fas fa-clipboard-check cert-icon"></i>
-                    <h4>ISO 9001:2015 Internal Auditor</h4>
-                    <span class="cert-year">2022</span>
-                </div>
-
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="500">
-                    <i class="fas fa-hospital cert-icon"></i>
-                    <h4>ISO 13485:2016 Medical Devices QMS</h4>
-                    <span class="cert-year">2018</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <i class="fas fa-envelope"></i>
-                Get In Touch
-            </h2>
-
-            <div class="contact-content">
-                <div class="contact-info" data-aos="fade-right">
-                    <h3>Let's Connect!</h3>
-                    <p>Contact me for AI automation projects, multi-agent systems, or collaboration opportunities.</p>
-
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>betulaykaba.work@gmail.com</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Istanbul, Turkey</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-social">
-                        <a href="https://linkedin.com/in/betulay-kaba" target="_blank" class="social-btn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/betulaykabaa" target="_blank" class="social-btn">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="mailto:betulaykaba.work@gmail.com" class="social-btn">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="contact-form" data-aos="fade-left">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" placeholder="Your Name" required>
-                            <i class="fas fa-user"></i>
-                        </div>
-
-                        <div class="form-group">
-                            <input type="email" id="email" placeholder="Your Email" required>
-                            <i class="fas fa-envelope"></i>
-                        </div>
-
-                        <div class="form-group">
-                            <input type="text" id="subject" placeholder="Subject" required>
-                            <i class="fas fa-tag"></i>
-                        </div>
-
-                        <div class="form-group">
-                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                            <i class="fas fa-comment"></i>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary btn-block">
-                            <i class="fas fa-paper-plane"></i>
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h3>Betulay Kaba</h3>
-                <p>AI Project Specialist & Biomedical Engineer</p>
-            </div>
-
-            <div class="footer-links">
-                <a href="#home">Home</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="#top" class="brand">Betulay Kaba</a>
+            <nav class="site-nav" id="siteNav">
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
-            </div>
-
-            <div class="footer-social">
-                <a href="https://linkedin.com/in/betulay-kaba" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/betulaykabaa" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="mailto:betulaykaba.work@gmail.com">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span>
+            </button>
         </div>
+    </header>
 
-        <div class="footer-bottom">
-            <p>&copy; 2025 Betulay Kaba. All rights reserved.</p>
+    <main id="top">
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap">
+                <p class="eyebrow">Istanbul, Turkey</p>
+                <h1>Betulay Kaba</h1>
+                <p class="role">Founder, Andraste Labs</p>
+                <p class="lede">
+                    I build AI systems that have to prove their work: Team-AI, a platform where eight
+                    specialist agents generate full-stack applications, and Aegis, an open source validator
+                    for AI-generated code. Before that, biomedical engineering and four years in medical
+                    device quality, where nothing ships on "it looks fine".
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-solid" href="#projects">See my work</a>
+                    <a class="btn btn-ghost" href="https://github.com/andraste-labs/aegis" target="_blank" rel="noopener">Aegis on GitHub</a>
+                </div>
+                <ul class="contact-row">
+                    <li>
+                        <a href="mailto:betulaykaba.work@gmail.com">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></svg>
+                            betulaykaba.work@gmail.com
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://linkedin.com/in/betulay-kaba" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+                            LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/betulaykabaa" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            GitHub
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Facts -->
+        <section class="facts">
+            <div class="wrap facts-grid">
+                <div class="fact"><span class="fact-number">5</span><span class="fact-label">Years of experience</span></div>
+                <div class="fact"><span class="fact-number">8</span><span class="fact-label">AI agents built</span></div>
+                <div class="fact"><span class="fact-number">5</span><span class="fact-label">Key projects</span></div>
+                <div class="fact"><span class="fact-number">5</span><span class="fact-label">Certifications</span></div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <p class="section-label">About</p>
+                <h2>From verified devices to verified code</h2>
+                <div class="prose">
+                    <p>
+                        AI builder and biomedical engineer with a career built at the intersection of
+                        technology, quality, and healthcare. My interest in AI began during university,
+                        where I worked on ML-based sleep stage classification and autonomous UAV systems.
+                    </p>
+                    <p>
+                        During 4 years as a Quality Manager in the medical device industry, I identified
+                        critical workflow inefficiencies and began building AI-driven solutions. In October
+                        2025 I founded Andraste Labs, where I build Team-AI, a multi-agent code generation
+                        platform, and Aegis, an open source validator for AI-generated code. Since July 2026
+                        this is my full-time work.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section section-alt">
+            <div class="wrap">
+                <p class="section-label">Experience</p>
+                <h2>Where I have worked</h2>
+
+                <ol class="xp-list">
+                    <li class="xp-item">
+                        <div class="xp-meta">
+                            <span class="xp-date">Oct 2025 - Present</span>
+                        </div>
+                        <div class="xp-body">
+                            <h3>Founder <span class="xp-org">Andraste Labs</span></h3>
+                            <ul>
+                                <li>Building Team-AI: 8 specialist AI agents that plan, build, and validate full-stack applications end to end</li>
+                                <li>Built a continuous validation engine: cross-file interface graph, data-contract pinning, deterministic autofixes</li>
+                                <li>Open-sourcing the validation core as Aegis (Apache 2.0), launching Fall 2026</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="xp-item">
+                        <div class="xp-meta">
+                            <span class="xp-date">Jan 2026 - Jul 2026</span>
+                        </div>
+                        <div class="xp-body">
+                            <h3>AI Project Specialist <span class="xp-org">Arikan Time</span></h3>
+                            <ul>
+                                <li>Deployed generative AI pipeline (Gemini) producing 6 studio-angle images from single reference, eliminating $150K/year photography costs</li>
+                                <li>Built n8n agents that auto-generate PDF product catalogs saving 3 person-months/year</li>
+                                <li>Built ERP data enrichment bot via Google Chat + BigQuery pipeline</li>
+                                <li>Developed AI meeting minutes bot using LangChain + Gemini</li>
+                                <li>Deployed Gemini Vision pipeline extracting ~40 watch attributes automatically</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="xp-item">
+                        <div class="xp-meta">
+                            <span class="xp-date">Aug 2021 - Dec 2025</span>
+                        </div>
+                        <div class="xp-body">
+                            <h3>Product and Quality Manager <span class="xp-org">Gokay Medikal</span></h3>
+                            <ul>
+                                <li>ISO 9001 internal audits, MDR regulatory compliance</li>
+                                <li>Medical device registration on DMO portal</li>
+                                <li>Product training programs and tender management</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="xp-item">
+                        <div class="xp-meta">
+                            <span class="xp-date">2016 - 2021</span>
+                        </div>
+                        <div class="xp-body">
+                            <h3>B.Sc. Biomedical Engineering <span class="xp-org">Zonguldak Bulent Ecevit University</span></h3>
+                            <ul>
+                                <li>ML-based sleep stage classification (graduation project)</li>
+                                <li>Autonomous UAV systems development, TEKNOFEST 2020 contestant</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="wrap">
+                <p class="section-label">Projects</p>
+                <h2>Selected work</h2>
+
+                <div class="project-grid">
+                    <article class="project featured">
+                        <div class="project-top">
+                            <h3>Team-AI: Multi-Agent Code Generation</h3>
+                            <span class="badge">Andraste Labs</span>
+                        </div>
+                        <p>
+                            8 specialist AI agents powered by Claude API. DAG-based parallel workflow, quality
+                            gates, and a continuous validation engine. Now the core product of Andraste Labs;
+                            the validation core is open source as Aegis.
+                        </p>
+                        <p class="tags"><span>Claude API</span><span>DAG</span><span>Python</span></p>
+                        <a class="project-link" href="https://github.com/andraste-labs/aegis" target="_blank" rel="noopener">Validation core on GitHub</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project-top">
+                            <h3>MediConnect: AI Healthcare Platform</h3>
+                            <span class="badge">2025</span>
+                        </div>
+                        <p>
+                            Full-stack healthcare app: React + TypeScript + FastAPI. Patient dashboard, community
+                            with Care Circles, smartwatch sync. 40 automated tests, Docker deployment, role-based access.
+                        </p>
+                        <p class="tags"><span>React</span><span>FastAPI</span><span>Docker</span></p>
+                        <a class="project-link" href="https://github.com/betulaykabaa/MediConnect" target="_blank" rel="noopener">View on GitHub</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project-top">
+                            <h3>KAYRA: Emergency Triage System</h3>
+                            <span class="badge">2025</span>
+                        </div>
+                        <p>
+                            AI-powered patient triage scoring (ESI 1-5). Crisis detection, hospital routing,
+                            doctor panel. Flask + SQLAlchemy + WebSocket.
+                        </p>
+                        <p class="tags"><span>AI</span><span>Flask</span><span>WebSocket</span></p>
+                        <a class="project-link" href="https://github.com/betulaykabaa/KAYRA" target="_blank" rel="noopener">View on GitHub</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="project-top">
+                            <h3>n8n Agent Team: Workflow Automation</h3>
+                            <span class="badge">2025</span>
+                        </div>
+                        <p>
+                            Claude Code agent that builds n8n workflows via natural language. Multi-project
+                            support with credential isolation. Private repository, built for an employer environment.
+                        </p>
+                        <p class="tags"><span>Claude</span><span>n8n</span><span>CLI</span></p>
+                    </article>
+
+                    <article class="project">
+                        <div class="project-top">
+                            <h3>AI/ML Learning Path</h3>
+                            <span class="badge">2025</span>
+                        </div>
+                        <p>
+                            39 standalone Python scripts covering statistics, regression, classification, and
+                            boosting algorithms. A comprehensive hands-on AI/ML learning repository.
+                        </p>
+                        <p class="tags"><span>Python</span><span>ML</span><span>Stats</span></p>
+                        <a class="project-link" href="https://github.com/betulaykabaa/AI" target="_blank" rel="noopener">View on GitHub</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section section-alt">
+            <div class="wrap">
+                <p class="section-label">Skills</p>
+                <h2>What I work with</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3>AI &amp; Automation</h3>
+                        <p class="tags">
+                            <span>Multi-agent systems</span><span>Claude API</span><span>LangChain</span>
+                            <span>Generative AI</span><span>Gemini Vision</span><span>n8n</span>
+                            <span>LLM integration</span><span>Prompt engineering</span>
+                        </p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Data &amp; Integration</h3>
+                        <p class="tags">
+                            <span>BigQuery</span><span>ETL pipelines</span><span>REST APIs</span>
+                            <span>WebSocket</span><span>Redis</span><span>PostgreSQL</span>
+                        </p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Backend &amp; Programming</h3>
+                        <p class="tags">
+                            <span>Python (asyncio)</span><span>FastAPI</span><span>JavaScript</span>
+                            <span>TypeScript</span><span>Docker</span><span>Railway</span>
+                            <span>CI/CD</span><span>GitHub Actions</span><span>C++</span><span>MATLAB</span>
+                        </p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Quality &amp; Regulatory</h3>
+                        <p class="tags">
+                            <span>ISO 9001</span><span>ISO 13485</span><span>MDR compliance</span>
+                            <span>Internal audit</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="certs">
+                    <h3 class="certs-title">Certifications</h3>
+                    <ul class="cert-list">
+                        <li><span>Integrated QMS Quality Engineering</span><span class="cert-year">2024</span></li>
+                        <li><span>English C1</span><span class="cert-year">2023</span></li>
+                        <li><span>MDR Regulation</span><span class="cert-year">2022</span></li>
+                        <li><span>ISO 9001:2015 Internal Auditor</span><span class="cert-year">2022</span></li>
+                        <li><span>ISO 13485:2016 Medical Devices QMS</span><span class="cert-year">2018</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="wrap">
+                <p class="section-label">Contact</p>
+                <h2>Get in touch</h2>
+                <p class="prose contact-lede">
+                    For Andraste Labs, multi-agent systems, or collaboration: the fastest way to reach me is email.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-solid" href="mailto:betulaykaba.work@gmail.com">Email me</a>
+                    <a class="btn btn-ghost" href="https://linkedin.com/in/betulay-kaba" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn btn-ghost" href="https://github.com/betulaykabaa" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>&copy; <span id="year"></span> Betulay Kaba. Istanbul, Turkey.</p>
         </div>
     </footer>
 
-    <!-- Project Modal -->
-    <div id="projectModal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeProjectModal()">&times;</span>
-            <div id="modalContent" class="modal-body"></div>
-        </div>
-    </div>
-
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

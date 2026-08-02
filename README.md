@@ -26,7 +26,7 @@ Interactive portfolio website showcasing my experience in AI systems, healthcare
 
 ## Tech Stack
 
-HTML, CSS, JavaScript (vanilla, no frameworks). Animations via AOS library.
+HTML, CSS, JavaScript (vanilla, no frameworks, no external libraries). Fonts: Fraunces + Inter.
 
 ## Contact
 
