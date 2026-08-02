@@ -317,10 +317,10 @@ function initTypewriter() {
     if (!typedText) return;
     
     const roles = [
-        'AI Project Specialist',
-        'Biomedical Engineer',
+        'Founder, Andraste Labs',
         'Multi-Agent Systems Developer',
-        'Automation Engineer',
+        'AI Code Validation Builder',
+        'Biomedical Engineer',
         'Generative AI Developer'
     ];
     
@@ -900,7 +900,7 @@ document.addEventListener('visibilitychange', () => {
     if (document.hidden) {
         document.title = 'Come back! - Betulay Kaba';
     } else {
-        document.title = 'Betulay Kaba | AI Project Specialist & Biomedical Engineer';
+        document.title = 'Betulay Kaba | Founder, Andraste Labs';
     }
 });
 
