@@ -17,7 +17,7 @@ Interactive portfolio website showcasing my experience in AI systems, healthcare
 ## Highlights
 
 - **Founder, Andraste Labs** (Oct 2025 - Present): Team-AI, a multi-agent code generation platform, and [Aegis](https://github.com/andraste-labs/aegis), an open source validator for AI-generated code
-- **AI Project Specialist** at Arikan Time (Jan 2026 - Jul 2026): generative AI, n8n automation, ERP pipelines
+- **AI Project Specialist** at Arikan Group (Jan 2026 - Jul 2026): generative AI, n8n automation, ERP pipelines
 - **Biomedical Engineer**: 4 years in medical device quality management (ISO 9001, MDR)
 - **Open Source Projects:**
   - [MediConnect](https://github.com/betulaykabaa/MediConnect): AI healthcare platform
